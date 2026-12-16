@@ -1,0 +1,9 @@
+name = "svitlo-api"
+main = "index.js"
+compatibility_date = "2026-12-16"
+
+[vars]
+APP_TIMEZONE = "Europe/Kyiv"
+
+# После интеграции источника здесь можно добавить D1 и cron.
+# Не включать cron до готовности и проверки официального адаптера.
